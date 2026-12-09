@@ -9,7 +9,10 @@ Plain static files, no build step.
 - `numeric-keyboard/privacy/` is its privacy policy (the App Store Privacy Policy URL)
 - `numeric-keyboard/support/` is its support page (the App Store Support URL)
 - `whiteboard/` is the project page for Whiteboard - Draw & Mind Map, with `privacy/` and `support/` laid out the same way
+- `lesson-notes/` is the project page for Lesson Notes, with `privacy/` and `support/` laid out the same way
 - `assets/` holds the shared stylesheet and theme script
+- `favicon.svg`, `favicon.ico` and `apple-touch-icon.png` are the site icon; the two bitmap files are made from the SVG with `rsvg-convert` and `magick`
+- `.github/workflows/pages.yml` publishes the site with GitHub Actions on each push to `main`; it first checks that each local link points to a file
 - `404.html` is the not-found page GitHub Pages serves
 - `.nojekyll` tells GitHub Pages to serve the files as they are
 
