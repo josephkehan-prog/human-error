@@ -10,7 +10,7 @@ Plain static files, no build step.
 - `numeric-keyboard/support/` is its support page (the App Store Support URL)
 - `whiteboard/` is the project page for Whiteboard - Draw & Mind Map, with `privacy/` and `support/` laid out the same way
 - `lesson-notes/` is the project page for Lesson Notes, with `privacy/` and `support/` laid out the same way
-- `wavelength/` is the project page for Wavelength, an RSS reader in development (no privacy or support page yet)
+- `wavelength/` is the project page for Wavelength, with `privacy/` and `support/` laid out the same way. The policy text must match `PrivacyPolicyView.swift` in the app
 - `assets/` holds the shared stylesheet and theme script
 - `favicon.svg`, `favicon.ico` and `apple-touch-icon.png` are the site icon; the two bitmap files are made from the SVG with `rsvg-convert` and `magick` (the touch icon is rendered without rounded corners, because iOS adds its own)
 - `.github/workflows/pages.yml` publishes the site with GitHub Actions on each push to `main`; it first checks that each local link points to a file
