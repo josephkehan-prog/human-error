@@ -132,22 +132,6 @@ dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 
 dt { font-weight: 700; }
 dd { margin: 0; }
 
-/* Process table */
-.ps { border: 1px solid var(--ink-faint); background: var(--panel); }
-.ps .row {
-  display: grid;
-  grid-template-columns: 4.5ch 1fr 10ch;
-  gap: 12px;
-  padding: 8px 12px;
-  align-items: baseline;
-}
-.ps .head { color: var(--ink-dim); border-bottom: 1px solid var(--ink-faint); font-size: 12px; letter-spacing: .1em; }
-.ps .row + .row { border-top: 1px dashed var(--ink-faint); }
-.ps .name b { display: block; font-weight: 700; }
-.ps .name span { color: var(--ink-dim); font-size: 13px; }
-.ps .stat { color: var(--warn); text-align: right; text-shadow: 0 0 6px rgba(255, 176, 0, .35); }
-.ps .idle .stat, .ps .idle .name b, .ps .idle .pid { color: var(--ink-faint); text-shadow: none; }
-
 /* Hex dump */
 .hex {
   margin: 0;
@@ -232,9 +216,17 @@ a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
   letter-spacing: .08em;
   text-shadow: none;
 }
-.ps a.row { text-decoration: none; }
-.ps a.row:hover { background: rgba(255, 255, 255, .03); }
-.ps a.row:hover .name b { text-decoration: underline; text-underline-offset: 3px; }
+/* App stack on the home page */
+.stack { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.card { border: 1px solid var(--ink-faint); background: var(--panel); padding: 12px 14px; }
+.card h3 { margin: 0; font-size: 17px; font-weight: 700; }
+.card h3 a { text-decoration-color: var(--ink-dim); }
+.card .desc { margin: 2px 0 6px; color: var(--ink-dim); font-size: 13px; max-width: 62ch; }
+.card .stat { margin: 0 0 6px; font-size: 13px; color: var(--ink-dim); }
+.card .stat b { color: var(--warn); font-weight: 700; text-shadow: 0 0 6px rgba(255, 176, 0, .35); }
+.card .links { font-size: 13px; }
+.card.idle { border-style: dashed; }
+.card.idle .stat b { color: var(--ink-dim); text-shadow: none; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; list-style: none; }
 
 .doc .boot { margin-top: 18px; }
